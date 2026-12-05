@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Md Joshem Uddin’s research on topology, geometry, and machine learning for graphs, biological data, and evolving networks.">
+  <title>Research Interests | Md Joshem Uddin</title>
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <script src="assets/js/main.js" defer></script>
+  <style>
+    .research-page {
+      width: min(74ch, calc(100% - 3rem));
+      margin: 0 auto;
+      padding: clamp(2rem, 5vw, 3.25rem) 0;
+      color: #25303a;
+    }
+    .research-page h1, .research-page h2 {
+      font-family: Georgia, serif;
+      font-weight: 500;
+      line-height: 1.3;
+      letter-spacing: normal;
+      text-transform: none;
+      margin: 0;
+    }
+    .research-page h1 {
+      font-size: 1.625rem;
+      padding-bottom: .8rem;
+      border-bottom: 2px solid #763344;
+    }
+    .research-page section { padding: 1.25rem 0; }
+    .research-page section + section { border-top: 1px solid #dce0e2; }
+    .research-page h2 { font-size: 1.1875rem; color: #673344; }
+    .research-page p { font-size: 1rem; line-height: 1.65; margin: .45rem 0 0; }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <header class="site-header">
+    <div class="container header-main">
+      <div>
+        <p class="site-name"><a href="index.html">Md Joshem Uddin</a></p>
+        <p class="site-role">Topological Machine Learning · Graph Learning · Mathematical AI</p>
+      </div>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-navigation">Menu</button>
+      <nav class="site-nav" id="primary-navigation" aria-label="Primary navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="research.html" aria-current="page">Research</a></li>
+          <li><a href="publications.html">Publications</a></li>
+          <li><a href="talks.html">Talks</a></li>
+          <li><a href="teaching.html">Teaching</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" class="research-page">
+    <h1>Research Interests</h1>
+
+    <section id="topological-ml">
+      <h2>Topological and Geometric Machine Learning</h2>
+      <p>I bring ideas from pure mathematics into machine learning by turning the topology and geometry of data into features a model can use. I use persistent homology to track connected components and loops across scales, and persistent Laplacians to capture information beyond those counts. I am also exploring how commutative algebra can describe structures that emerge when several parameters vary together.</p>
+    </section>
+
+    <section id="graph-learning">
+      <h2>Graph Representation Learning</h2>
+      <p>Which atoms are bonded helps determine a molecule’s properties, just as connections between buses influence how a power grid behaves. Both examples motivate my work on graph representation learning. I design methods that combine a node’s attributes with its position in the graph and the structure of its neighborhood to classify individual nodes and entire networks.</p>
+    </section>
+
+    <section id="bioscience">
+      <h2>Mathematical AI for Bioscience</h2>
+      <p>In drug discovery, I study how the spatial arrangement of atoms can help predict molecular properties and how tightly a ligand binds to a protein. My work also includes biomedical imaging, particularly retinal image classification. In genomics, I am exploring how to represent biological sequences for machine learning, with a current interest in HIV sequence analysis.</p>
+    </section>
+
+    <section id="temporal-learning">
+      <h2>Temporal and Spatio-Temporal Learning</h2>
+      <p>Many real networks evolve. Interactions appear and disappear in a social network, and voltage measurements change across a power grid even when its connections stay fixed. I study how the location, timing, and order of these changes can help a model distinguish normal behavior from an anomaly. My methods combine graph structure with sequences of network observations.</p>
+    </section>
+
+    <section id="power-systems">
+      <h2>AI for Power-Grid Resilience and Cybersecurity</h2>
+      <p>I develop methods to detect outages, identify signs of cyberattacks, and locate abnormal behavior from grid measurements. My work spans distribution networks, grid-connected photovoltaic systems, and electric vehicle charging infrastructure.</p>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span data-year></span> Md Joshem Uddin</p>
+      <p><a href="contact.html">Contact</a></p>
+    </div>
+  </footer>
+</body>
+</html>
